@@ -12,8 +12,9 @@
 |---|---|---|
 | 🕯️ | <a href="https://gedoplan.github.io/Frohe-Weihnachten-2026/" target="_blank"><b>Adventskranz</b></a> | Die Startseite: An jedem Adventssonntag geht eine weitere Kerze an – und mit ihr ein neues Spiel. Einfach auf eine brennende Kerze klicken. |
 | 🃏 | <a href="https://gedoplan.github.io/Frohe-Weihnachten-2026/memory" target="_blank"><b>Memory</b></a> | Finde alle Paare – von der Zuckerstange über die Glühweintasse bis zur Angular-Kugel. |
-| 💡 | <a href="https://gedoplan.github.io/Frohe-Weihnachten-2026/lights" target="_blank"><b>Lichterkette</b></a> | Betätige die Schalter, bis die ganze Weihnachtsbeleuchtung strahlt. Wie viele Züge brauchst du? |
 | 🧩 | <a href="https://gedoplan.github.io/Frohe-Weihnachten-2026/sliding" target="_blank"><b>Schiebepuzzle</b></a> | Schiebe die Kacheln zurück an ihren Platz, bis das Weihnachtsbild komplett ist. |
+| 🎅 | <a href="https://gedoplan.github.io/Frohe-Weihnachten-2026/questions" target="_blank"><b>Gute Zeilen? Schlechte Zeilen?</b></a> | Knecht Ruprecht schreibt Code, der Weihnachtsmann reviewt. Erkennst du bei jeder Frage die eine richtige von vier Antworten? |
+| 💡 | <a href="https://gedoplan.github.io/Frohe-Weihnachten-2026/lights" target="_blank"><b>Lichterkette</b></a> | Betätige die Schalter, bis die ganze Weihnachtsbeleuchtung strahlt. Wie viele Züge brauchst du? |
 
 ## Unter der Haube
 

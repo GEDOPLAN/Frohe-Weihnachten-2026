@@ -1,0 +1,23 @@
+@if (questionStore.finished()) {
+  @if (questionStore.result()) {
+    <img src="guteZeilen.png" alt="Gute Zeilen"/>
+  } @else {
+    <img src="schlechteZeilen.png" alt="Schlechte Zeilen"/>
+  }
+} @else {
+  @let q = questionStore.currentQuestion();
+  <h1>
+    Gute Zeilen? Schlechte Zeilen?
+  </h1>
+  <h2 [innerHTML]="q.question"></h2>
+
+  <div class="answers">
+  @for (a of q.answers; track a) {
+    <div class="answer" appPulse
+         (pulseEnd)="questionStore.answer($index)">
+      {{ a }}
+    </div>
+  }
+  </div>
+}
+

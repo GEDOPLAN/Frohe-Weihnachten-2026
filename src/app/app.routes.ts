@@ -19,6 +19,10 @@ export const routes: Routes = [
     loadComponent: () => import('./feature/sliding/sliding').then((m) => m.Sliding),
   },
   {
+    path: 'questions',
+    loadComponent: () => import('./feature/questions/questions').then((m) => m.Questions),
+  },
+  {
     path: 'lights',
     loadComponent: () => import('./feature/lights/lights').then((m) => m.Lights),
   },

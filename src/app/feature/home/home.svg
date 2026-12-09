@@ -79,7 +79,7 @@
     </g>
   </g>
 
-  <g class="candle candle-2" data-candle="2" [routerLink]="appStore.advent() >= 2 ? '/lights' : null">
+  <g class="candle candle-2" data-candle="2" [routerLink]="appStore.advent() >= 2 ? '/sliding' : null">
     <rect x="225" y="96" width="50" height="114" rx="7" fill="#016EB6"/>
     <rect x="259" y="96" width="16" height="114" fill="#015791"/>
     <path d="M225 104 Q225 96 232 96 H268 Q275 96 275 104 V112 Q269 112 268 120 Q267 128 263 128 Q259 128 259 118 Q258 110 250 110 Q244 110 243 124 Q242 134 237 134 Q232 134 232 122 Q232 113 225 113 Z" fill="#3a9be0"/>
@@ -99,7 +99,7 @@
     </g>
   </g>
 
-  <g class="candle candle-3" data-candle="3" [routerLink]="appStore.advent() >= 3 ? '/sliding' : null">
+  <g class="candle candle-3" data-candle="3" [routerLink]="appStore.advent() >= 3 ? '/questions' : null">
     <rect x="325" y="96" width="50" height="114" rx="7" fill="#016EB6"/>
     <rect x="359" y="96" width="16" height="114" fill="#015791"/>
     <path d="M325 104 Q325 96 332 96 H368 Q375 96 375 104 V112 Q369 112 368 120 Q367 128 363 128 Q359 128 359 118 Q358 110 350 110 Q344 110 343 124 Q342 134 337 134 Q332 134 332 122 Q332 113 325 113 Z" fill="#3a9be0"/>
@@ -119,7 +119,7 @@
     </g>
   </g>
 
-  <g class="candle candle-4" data-candle="4" [routerLink]="appStore.advent() >= 4 ? '/sliding' : null">
+  <g class="candle candle-4" data-candle="4" [routerLink]="appStore.advent() >= 4 ? '/lights' : null">
     <rect x="425" y="96" width="50" height="114" rx="7" fill="#016EB6"/>
     <rect x="459" y="96" width="16" height="114" fill="#015791"/>
     <path d="M425 104 Q425 96 432 96 H468 Q475 96 475 104 V112 Q469 112 468 120 Q467 128 463 128 Q459 128 459 118 Q458 110 450 110 Q444 110 443 124 Q442 134 437 134 Q432 134 432 122 Q432 113 425 113 Z" fill="#3a9be0"/>
